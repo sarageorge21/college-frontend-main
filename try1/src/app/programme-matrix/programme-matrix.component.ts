@@ -399,6 +399,7 @@ export class ProgrammeMatrixComponent {
   getTotalHoursPerWeek(): number {
     return this.courses.reduce((total, course) => total + course.hoursPerWeek, 0);
   }
+  
 
   getTotalCredits(): number {
     return this.courses.reduce((total, course) => total + course.credits, 0);
